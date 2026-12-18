@@ -1,16 +1,20 @@
-## Hi there 👋
+# Morning, I'm BagelSalazar 🐛
 
-<!--
-**BagelSalazar/BagelSalazar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer who loves bug bounties
 
-Here are some ideas to get you started:
+**What are you working on right now?**
+Building a self-hosted dashboard; Learning Elixir and Swift.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a embedded systems developer. I break things, then fix them. Based in Jerusalem Israel.
+
+**What are you interested in?**
+Mostly performance and side projects.
+
+**Any fun fact?**
+I own more keyboards than desks.
+
+**What do you work with?**
+`Bash` · `Python & pandas` · `Rust & WebAssembly` · `Go` · `Python & FastAPI` · `Go & PostgreSQL`.
+
+_Cheers!_
